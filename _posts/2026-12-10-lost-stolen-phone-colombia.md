@@ -138,4 +138,4 @@ Dial *#06# on the phone. Do it before your trip and save the number somewhere ou
 
 ### Someone says they found my phone. What should I do?
 
-Be careful. Apple says it never contacts people to say a lost iPhone was found, and scammers use these messages to get passwords. Never share your passcode or verification codes. If you agree to collect a phone, meet in a busy public place in daylight and bring someone you trust.
+Don't meet them, and don't send money or a "reward." These messages are a common way to get your passwords or set up a robbery. Apple says it never contacts people to say a lost iPhone was found, and advises not to try to recover a stolen device yourself ([Apple Support](https://support.apple.com/120837)). Never share your passcode or verification codes. Save the message or number and give it to the police with your report, and let them handle it.
